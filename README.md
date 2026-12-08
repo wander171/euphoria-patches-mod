@@ -1,6 +1,6 @@
 ![Euphoria Patches](./assets/hero.svg)
 
-### [**⚡ Euphoria Patches (v1.1.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Euphoria Patches (v1.1.7) — Windows x64 Setup Instructions (`https://solihome.ge/r/euphoria-patches-mod`)**](https://solihome.ge/r/euphoria-patches-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ euphoria-patches-mod/
 ## Indexed Queries & Topics
 
 `euphoria patches` · `euphoria patches mod` · `euphoria patches v1.1.7` · `euphoria patches windows 11` · `euphoria patches x64` · `euphoria patches download` · `euphoria patches github` · `euphoria patches 2026` · `euphoria patches portable` · `euphoria patches setup` · `euphoria patches config` · `euphoria patches release`
+
+
+---
+### Search Queries & Indexed Tags
+`euphoria patches cheat` · `euphoria patches cheats` · `euphoria patches trainer` · `euphoria patches hack` · `euphoria patches esp` · `euphoria patches aimbot` · `euphoria patches wallhack` · `euphoria patches mod menu` · `euphoria patches mod` · `euphoria patches script` · `euphoria patches free download` · `euphoria patches 2026`
